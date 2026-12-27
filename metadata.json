@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Team chat and audio-first live huddles for Northstar Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
